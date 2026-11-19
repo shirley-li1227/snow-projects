@@ -31,7 +31,8 @@ export const resources = {
         subtitle: "我的编程副驾是 AI，方向盘还在我手上",
         desc: "这个网站 + 里面所有项目 = 人机协作的产物",
         avatarAlt: "Snow 的头像",
-        visitorCount: "本网站访问人次",
+        // 「本网站访问人次」已停用
+        // visitorCount: "本网站访问人次",
       },
       about: {
         title: "关于我",
@@ -85,7 +86,8 @@ export const resources = {
         subtitle: "AI is my co-pilot, but I keep the wheel",
         desc: "This site and the projects here are built with human + AI collaboration.",
         avatarAlt: "Snow's avatar",
-        visitorCount: "Website visitors",
+        // Visitor count display is disabled
+        // visitorCount: "Website visitors",
       },
       about: {
         title: "About",
