@@ -3,18 +3,20 @@ import { useTranslation } from 'react-i18next'
 
 export function Projects() {
   const { t } = useTranslation()
-  const categories = ['个人工具', 'AI应用', '全栈应用', '小程序'] as const
+  const categories = ['Agents', 'AI应用', '全栈应用', '小程序', '个人工具'] as const
   const categoryTitleColorMap: Record<(typeof categories)[number], string> = {
-    个人工具: 'text-cyan-300',
+    Agents: 'text-violet-300',
     AI应用: 'text-fuchsia-300',
     全栈应用: 'text-emerald-300',
     小程序: 'text-amber-300',
+    个人工具: 'text-cyan-300',
   }
   const categoryIconMap: Record<(typeof categories)[number], string> = {
-    个人工具: '🧰',
+    Agents: '🧠',
     AI应用: '🤖',
     全栈应用: '🧩',
     小程序: '📱',
+    个人工具: '🧰',
   }
   const getAutoPreviewImage = (
     link: string,

@@ -1,6 +1,6 @@
 export type Project = {
   name: string;
-  category: "个人工具" | "AI应用" | "全栈应用" | "小程序";
+  category: "个人工具" | "Agents" | "AI应用" | "全栈应用" | "小程序";
   version: string;
   image: string;
   description: string;
@@ -151,6 +151,32 @@ export const projects: Project[] = [
     ],
     link: "https://speech-recognition-1ca.pages.dev/",
     sourceLink: "https://github.com/shirley-li1227/speech-recognition",
+  },
+  {
+    name: "低代码表单生成 Agent",
+    category: "Agents",
+    version: "v1.0.0",
+    image:
+      "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?auto=format&fit=crop&w=1200&q=80",
+    description:
+      "三合一 Agent 服务：把自然语言需求转成强类型表单 Schema。LangGraph 作状态机编排（检索 → 生成 → 规则校验 → 不合格循环重生成 → 人工审批），PydanticAI 保证输出经过 Pydantic 严格校验，LangChain 负责规范文档的 RAG 召回，FastAPI 封装为异步接口（登记即返 202，进度经 SSE 逐节点推送，不可用时自动退回轮询）。前端 React + Ant Design 提供需求输入、任务步骤与人工审批、表单实时预览，中间由 NestJS 网关统一转发。",
+    techStack: [
+      "Python",
+      "LangGraph",
+      "PydanticAI",
+      "LangChain",
+      "FastAPI",
+      "RAG",
+      "SSE",
+      "NestJS",
+      "React 18",
+      "TypeScript",
+      "Ant Design",
+      "智谱 GLM",
+      "Docker Compose",
+    ],
+    link: "https://form-agent-web.pages.dev/",
+    sourceLink: "https://gitee.com/moningmo/form-agent",
   },
   {
     name: "个人技术博客",
