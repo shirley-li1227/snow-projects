@@ -178,7 +178,7 @@ export const projects: Project[] = [
       "智谱 GLM",
       "Docker Compose",
     ],
-    link: "https://form-agent-web.pages.dev/",
+    link: "http://139.196.229.249:8080/",
     sourceLink: "https://gitee.com/moningmo/form-agent",
   },
   {
