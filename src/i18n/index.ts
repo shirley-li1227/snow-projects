@@ -39,8 +39,8 @@ export const resources = {
         lead:
           "你好，我是 Snow。作品集中大部分项目来自「人机协作」迭代：我负责架构与产品取舍，用 AI 加速编码与文档，再把可上线的结果沉淀成独立仓库与演示地址。",
         detail:
-          "技术侧我习惯以 React + TypeScript + Vite 做主栈，也做过 Vue 3 全栈工具；在 AI 应用里对接过大模型对话、流式写作、文生图与语音转写；在全栈与边缘场景里用 Cloudflare Workers + Hono + D1（及 KV）部署博客、社区、商城与 GitHub 学习助手；此外还有微信原生小程序的本地记账实践。我关注组件复用、移动端体验与性能（如图片懒加载、按需请求），也乐于把复杂能力拆成用户能一眼看懂的产品形态。",
-        stats: "本页已收录 {{count}} 个作品，覆盖个人工具、Agents、AI 应用、全栈（含边缘部署）与小程序。",
+          "技术侧我习惯以 React + TypeScript + Vite 做主栈，也做过 Vue 3 全栈工具；在 AI 应用里对接过大模型对话、流式写作、文生图与语音转写，并用 RAG 检索 + 状态机编排做过血糖问答、低代码表单生成这类 Agent；部署上更愿意自己掌控基础设施——阿里云轻量上一套 Docker Compose 跑 nginx + Hono on Node + SQLite，把商城、两个 Agent 和这个站点都自托管起来，早期的博客、社区与 GitHub 学习助手则跑在 Cloudflare Workers + D1/KV 上；此外还有微信原生小程序的本地记账实践。我关注组件复用、移动端体验与性能（如图片懒加载、按需请求），也乐于把复杂能力拆成用户能一眼看懂的产品形态。",
+        stats: "本页已收录 {{count}} 个作品，覆盖个人工具、Agents、AI 应用、全栈（自托管与边缘部署）与小程序。",
         exploreProjects: "浏览项目展示",
         skills: {
           frontend: "前端与客户态",
@@ -94,8 +94,8 @@ export const resources = {
         lead:
           "Hi, I'm Snow. Most pieces here were built with human + AI collaboration: I own architecture and product trade-offs, use AI to speed up implementation and docs, then ship demos and open repos I can stand behind.",
         detail:
-          "I mainly work in React + TypeScript + Vite, and have shipped Vue 3 full-stack tools. On the AI side I've wired up chat, streaming writing, image generation, and speech-to-text against vendor APIs. For full-stack and edge, I deploy Cloudflare Workers + Hono + D1 (and KV) for blog, Q&A, e-commerce, and a GitHub learning assistant. I also built a WeChat mini program for local-first accounting. I care about reusable components, mobile UX, and performance (lazy media, scoped fetching), and about turning complex stacks into simple interfaces.",
-        stats: "{{count}} projects are listed here: productivity tools, agent apps, AI apps, full-stack edge apps, and a mini program.",
+          "I mainly work in React + TypeScript + Vite, and have shipped Vue 3 full-stack tools. On the AI side I've wired up chat, streaming writing, image generation, and speech-to-text against vendor APIs, and built agents on RAG retrieval plus state-machine orchestration (a glucose Q&A agent and a low-code form-generating agent). For deployment I prefer owning the stack: one Docker Compose on an Alibaba Cloud lightweight server runs nginx + Hono on Node + SQLite and self-hosts the mall, both agents, and this site; earlier blog, Q&A, and GitHub learning assistant projects run on Cloudflare Workers with D1/KV. I also built a WeChat mini program for local-first accounting. I care about reusable components, mobile UX, and performance (lazy media, scoped fetching), and about turning complex stacks into simple interfaces.",
+        stats: "{{count}} projects are listed here: productivity tools, agent apps, AI apps, full-stack apps (self-hosted and edge), and a mini program.",
         exploreProjects: "Browse projects",
         skills: {
           frontend: "Frontend & client",
