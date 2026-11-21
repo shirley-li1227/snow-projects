@@ -40,3 +40,6 @@ lerna-debug.log*
 
 # TypeScript cache
 *.tsbuildinfo
+
+# Deploy env
+deploy/.env

@@ -1,0 +1,17 @@
+# snow-projects 自托管编排：Vite 静态产物由 nginx 托管
+# 用法：cp deploy/.env.example deploy/.env → docker compose -f deploy/compose.yaml --env-file deploy/.env up -d --build
+name: snow-projects
+
+services:
+  web:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+      args:
+        NPM_REGISTRY: ${NPM_REGISTRY:-https://registry.npmmirror.com}
+    image: snow-projects-web:0.1
+    container_name: snow-projects-web
+    restart: unless-stopped
+    ports:
+      - "${WEB_PORT:-8090}:80"
+    mem_limit: 96m
