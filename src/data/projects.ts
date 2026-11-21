@@ -73,18 +73,21 @@ export const projects: Project[] = [
     image:
       "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
     description:
-      "一个 AI 聊天助手，使用 React + TypeScript + Vite 作为前端框架，Tailwind CSS 编写样式。通过调用大模型 API 实现智能对话，对话历史使用 LocalStorage 保存，并使用 react-markdown 渲染 AI 回复内容。",
+      "全栈 AI 聊天应用，支持多用户与多会话、SSE 流式对话、图片理解、Markdown 渲染，以及网页抓取、长期记忆等 Agent 工具。前端使用 React 19，后端使用 NestJS，支持 SQLite 与 PostgreSQL 持久化。",
     techStack: [
-      "React",
+      "React 19",
       "TypeScript",
       "Vite",
-      "Tailwind CSS",
-      "LLM API",
-      "LocalStorage",
-      "react-markdown",
+      "Tailwind CSS 4",
+      "NestJS 11",
+      "TypeORM",
+      "SQLite",
+      "PostgreSQL",
+      "SSE",
+      "Agent Tools",
     ],
-    link: "https://ai-chat-6bd.pages.dev/",
-    sourceLink: "https://github.com/shirley-li1227/ai-chat",
+    link: "http://139.196.229.249/",
+    sourceLink: "https://gitee.com/moningmo/ai-chat",
   },
   {
     name: "智能写作应用",
@@ -177,6 +180,27 @@ export const projects: Project[] = [
     ],
     link: "https://form-agent-web.pages.dev/",
     sourceLink: "https://gitee.com/moningmo/form-agent",
+  },
+  {
+    name: "血糖指南问答 Agent",
+    category: "Agents",
+    version: "v1.0.0",
+    image:
+      "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80",
+    description:
+      "面向血糖自我管理的问答 Agent，结合规则引擎与糖尿病指南混合检索。对危险数值进行规则短路，并对诊断、用药等问题设置安全边界；支持回答溯源、引用校验与执行链路追踪。",
+    techStack: [
+      "Python",
+      "FastAPI",
+      "规则引擎",
+      "RAG",
+      "BM25",
+      "TF-IDF",
+      "YAML",
+      "Docker Compose",
+    ],
+    link: "http://139.196.229.249:8000/",
+    sourceLink: "https://gitee.com/moningmo/glucose-agent",
   },
   {
     name: "个人技术博客",
