@@ -6,7 +6,7 @@ export type Project = {
   description: string;
   techStack: string[];
   link: string;
-  /** GitHub 仓库地址，新标签页打开；未配置时不展示可点击的「查看源码」 */
+  /** 源码仓库地址（Gitee / GitHub），新标签页打开；未配置时不展示可点击的「查看源码」 */
   sourceLink?: string;
 };
 
@@ -288,21 +288,21 @@ export const projects: Project[] = [
     image:
       "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1200&q=80",
     description:
-      "Mini 在线商城示例：前后端同域部署，Cloudflare Worker 同时托管静态资源与 `/api`。后端基于 Hono + D1（SQLite 兼容），会话使用 KV + HttpOnly Cookie，实现轻量但完整的电商闭环。",
+      "Mini 在线商城示例：前后端同域部署，nginx 托管前端并把 `/api` 反代到 Node 进程。后端基于 Hono + Node，数据与会话都落在 SQLite（Node 内置 `node:sqlite`，会话用 HttpOnly Cookie + 服务端会话表），Docker Compose 部署在阿里云轻量应用服务器，实现轻量但完整的电商闭环。",
     techStack: [
       "React",
       "TypeScript",
       "Vite",
       "Tailwind CSS",
-      "Cloudflare Workers",
       "Hono",
-      "Cloudflare D1",
-      "Cloudflare KV",
+      "Node.js",
+      "SQLite（node:sqlite）",
       "HttpOnly Cookie",
-      "Wrangler CLI",
+      "nginx",
+      "Docker Compose",
     ],
-    link: "https://online-mall.moningmo.workers.dev/",
-    sourceLink: "https://github.com/shirley-li1227/online-mall",
+    link: "http://139.196.229.249:8089/",
+    sourceLink: "https://gitee.com/moningmo/online-mall",
   },
   {
     name: "记账小程序（accounting-miniapp）",
