@@ -45,7 +45,7 @@ export const resources = {
         skills: {
           frontend: "前端与客户态",
           ai: "AI 与智能化",
-          platform: "全栈与边缘平台",
+          platform: "全栈与部署",
         },
       },
       projects: {
@@ -100,7 +100,7 @@ export const resources = {
         skills: {
           frontend: "Frontend & client",
           ai: "AI & multimodal",
-          platform: "Full-stack & edge",
+          platform: "Full-stack & deployment",
         },
       },
       projects: {

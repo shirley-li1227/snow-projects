@@ -18,6 +18,8 @@ export const skillGroups: { id: SkillGroupId; items: string[] }[] = [
     id: 'ai',
     items: [
       '智谱 GLM / OpenAI 兼容 API',
+      'RAG 检索（BM25 · TF-IDF）',
+      'LangGraph · PydanticAI',
       'SSE · 流式输出',
       'ASR · 文生图',
       'react-markdown',
@@ -26,13 +28,14 @@ export const skillGroups: { id: SkillGroupId; items: string[] }[] = [
   {
     id: 'platform',
     items: [
-      'Cloudflare Workers',
+      '阿里云轻量 · Docker Compose',
+      'nginx 静态托管与反代',
+      'Node.js',
       'Hono',
       'Express',
-      'D1 · SQLite',
-      'KV · Cookie 会话',
-      'JWT',
-      'Wrangler',
+      'SQLite（node:sqlite）',
+      'Cloudflare Workers · D1 · KV',
+      'JWT · Cookie 会话',
     ],
   },
 ]
