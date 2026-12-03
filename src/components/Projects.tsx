@@ -27,6 +27,15 @@ export function Projects() {
       return fallbackImage
     }
 
+    // 截图服务只抓取 80/443 端口的公网站点，带自定义端口的链接直接用项目原图。
+    try {
+      if (new URL(link).port) {
+        return fallbackImage
+      }
+    } catch {
+      return fallbackImage
+    }
+
     // 将版本参数注入到目标站点 URL，再交给截图服务，尽可能触发重新抓取。
     const separator = link.includes('?') ? '&' : '?'
     const versionedTargetUrl = `${link}${separator}snapshot_version=${encodeURIComponent(version)}`
