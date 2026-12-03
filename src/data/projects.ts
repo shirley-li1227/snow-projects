@@ -182,7 +182,7 @@ export const projects: Project[] = [
     sourceLink: "https://gitee.com/moningmo/form-agent",
   },
   {
-    name: "血糖指南问答 Agent",
+    name: "通用问答RAG Agent",
     category: "Agents",
     version: "v1.0.0",
     image:
