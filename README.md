@@ -34,12 +34,21 @@ npm run lint       # ESLint
 
 ## 部署（阿里云轻量 + Docker Compose）
 
+首次部署：
+
 ```bash
 cp deploy/.env.example deploy/.env      # 改 WEB_PORT / NPM_REGISTRY
 docker compose -f deploy/compose.yaml --env-file deploy/.env up -d --build
 curl -s -o /dev/null -w "%{http_code}\n" localhost:8090/
 ```
 
+后续发布（代码推送到 Gitee 后，在服务器执行）：
+
+```bash
+sh /opt/snow-projects/deploy/deploy.sh
+```
+
+- **增量发布**：复用 `/tmp/sp` 做 `git fetch --depth 1` + `reset --hard`，再用 `rsync --checksum` 同步到 `/opt/snow-projects`。内容未变的文件 mtime 保持不变，Docker 的 `npm ci` 层能命中缓存，实测通常几秒完成；`deploy/.env` 不会被覆盖或删除
 - **构建**：镜像内多阶段构建（`node:22-slim` 打产物 → `nginx:1.27-alpine` 托管），无需在服务器装 Node
 - **端口**：宿主 `${WEB_PORT:-8090}` → 容器 80；端口改过要在控制台防火墙同步放行
 - **缓存**：带 hash 的静态资源缓存 7 天，`index.html` 不缓存，更新后刷新即生效
